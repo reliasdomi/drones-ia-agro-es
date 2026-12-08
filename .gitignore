@@ -1,0 +1,7 @@
+datos/
+.venv
+__pycache__/
+*/salidas/
+runs/
+*.pt
+.ipynb_checkpoints/

@@ -1,0 +1,11 @@
+[project]
+name = "drones-ia-agro-es"
+version = "0.1.0"
+description = "Drones + IA para agricultura de precisión, en español, con notebooks ejecutables"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy", "scipy", "pandas", "matplotlib", "opencv-python-headless", "scikit-image",
+  "rasterio", "geopandas", "shapely", "pyogrio",
+  "jupyterlab", "nbconvert", "ipykernel", "jupytext",
+  "ultralytics", "sahi", "deepforest", "transformers", "lap", "ipywidgets", "pypdf",
+]

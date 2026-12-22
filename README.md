@@ -1,11 +1,32 @@
-# Drones + IA para agricultura de precisión (en español)
+<div align="center">
 
-Curso práctico en **notebooks ejecutables** con **datos públicos reales**: ortomosaicos, índices de vegetación,
-zonas de manejo, alturas de copa, fallas de siembra y visión por computadora sobre video de dron.
-Cada lección explica **qué** se hace y **por qué**, termina con un ejercicio (con la solución escondida) y un `assert`
-que comprueba el resultado.
+# 🛸 Drones + IA para agricultura de precisión
 
-Los notebooks ya están **ejecutados**: en GitHub se leen con resultados e imágenes, sin correr nada.
+**Curso práctico en español: de las fotos de un dron a mapas que sirven para decidir en campo.**
+
+![notebooks](https://img.shields.io/badge/notebooks-9%20ejecutados-f97316?logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white) ![datos](https://img.shields.io/badge/datos-p%C3%BAblicos-16a34a) [![Código MIT](https://img.shields.io/badge/código-MIT-lightgrey)](LICENSE) [![Texto CC BY 4.0](https://img.shields.io/badge/texto-CC_BY_4.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/deed.es)
+
+</div>
+
+| Detectar ganado | Segmentar cada animal |
+|:---:|:---:|
+| [![Vacas detectadas con recuadros](docs/deteccion.jpg)](3_IA_Videos_Drone/01_detectar_animales_video.ipynb) | [![Siluetas de vacas a color](docs/siluetas.jpg)](3_IA_Videos_Drone/03_siluetas_segmentacion.ipynb) |
+| **Medir el vigor (NDVI, NDRE)** | **Medir alturas (DSM − DTM)** |
+| [![Mapas de falso color, NDVI y NDRE](docs/indices.jpg)](1_QGIS_y_Drones/02_indices_vegetacion.ipynb) | [![Modelos DSM, DTM y altura de copa](docs/alturas.jpg)](1_QGIS_y_Drones/04_dsm_dtm_altura.ipynb) |
+
+**Encontrar fallas de siembra**
+
+[![Hileras de frijol con los huecos marcados en rojo](docs/fallas.jpg)](2_IA_Ortomosaicos/06_fallas_de_siembra.ipynb)
+
+Todas las imágenes salen de los notebooks de este repo.
+
+## Cómo está pensado
+
+- **Qué y por qué.** Cada lección explica la decisión, además del código.
+- **Se lee sin instalar nada.** Los notebooks ya están ejecutados: en GitHub se ven con resultados e imágenes.
+- **Se comprueba solo.** Cada lección cierra con un ejercicio, la solución escondida y un `assert` que revisa tu resultado.
+
+**¿Por dónde empiezo?** Si vienes del campo o de los SIG, por la [1.1](1_QGIS_y_Drones/01_ortomosaico_gsd_vuelo.ipynb). Si ya programas y quieres visión por computadora, por la [3.1](3_IA_Videos_Drone/01_detectar_animales_video.ipynb).
 
 ## Lecciones
 

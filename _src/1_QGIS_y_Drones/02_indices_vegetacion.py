@@ -10,7 +10,7 @@
 # Datos:
 # - RGB: `datos/nadir_aukerman/ortho.tif` (5 cm/px).
 # - Multiespectral: `datos/nadir_garfield_msp/reflectance.tif`, dataset *garfield* (Parrot Sequoia, CC0) procesado
-#   con Nadir a **reflectancia** (0–1) con 4 bandas: verde, rojo, red-edge y NIR.
+#   con Nadir a **reflectancia relativa** (sin panel de calibración) con 4 bandas: verde, rojo, red-edge y NIR.
 
 # %%
 import sys; sys.path.insert(0, "..")
@@ -57,7 +57,7 @@ plt.tight_layout(); plt.show()
 # - **NDVI** = (NIR − Rojo) / (NIR + Rojo). Se **satura** en cultivos densos (todo da ~0.9).
 # - **NDRE** = (NIR − RedEdge) / (NIR + RedEdge). Sigue distinguiendo en dosel cerrado, así que es mejor para nitrógeno en etapas avanzadas.
 #
-# **Importante:** se calculan sobre **reflectancia** (calibrada con el panel o el sensor de luz). Con números
+# **Importante:** se calculan sobre **reflectancia** (lo ideal es calibrarla con el panel; la de este vuelo es relativa, así que no compares sus valores con los de otro vuelo). Con números
 # digitales crudos, un vuelo nublado y uno soleado no se pueden comparar.
 
 # %%

@@ -63,9 +63,10 @@ Las fuentes están en `_src/` como `.py` (formato *percent* de jupytext). Para r
 
 ### Rásters del curso 1
 Salen de los vuelos de ejemplo de OpenDroneMap ([aukerman](https://github.com/OpenDroneMap/odm_data_aukerman) y
-[garfield](https://github.com/OpenDroneMap/odm_data_garfield_msp), ambos CC0). Mientras se suben ya procesados a Zenodo,
-puedes procesarlos con [WebODM](https://github.com/OpenDroneMap/WebODM) y dejar `ortho.tif`, `dsm.tif` y `dtm.tif` en
-`datos/nadir_aukerman/`, y `ndvi.tif` y `reflectance.tif` en `datos/nadir_garfield_msp/`.
+[garfield](https://github.com/OpenDroneMap/odm_data_garfield_msp), ambos CC0). `descargar_datos.sh` baja los rásters ya
+procesados (unos 200 MB) del [Release `datos-v1`](https://github.com/reliasdomi/drones-ia-agro-es/releases/tag/datos-v1)
+de este repo y verifica su SHA-256. Los rásters procesados son CC BY 4.0, y la reflectancia de *garfield* tiene
+calibración relativa: sirve para aprender, no para comparar valores absolutos entre vuelos.
 
 ## Datos y modelos de terceros
 
@@ -77,7 +78,8 @@ puedes procesarlos con [WebODM](https://github.com/OpenDroneMap/WebODM) y dejar 
 | YOLO11 | Ultralytics | AGPL-3.0 |
 | Depth Anything V2 Small | Depth Anything | Apache-2.0 |
 
-Ningún dato se guarda en este repo: `descargar_datos.sh` los baja de su fuente original.
+Los datos no se guardan en git: `descargar_datos.sh` baja el frijol y los videos de su fuente original, y los rásters
+procesados del Release.
 
 ## Licencia
 

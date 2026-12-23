@@ -87,3 +87,7 @@ procesados del Release.
 - Texto de las lecciones y figuras: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).
 
 Si lo usas en clase o en un trabajo, cítalo como: *Elías, R. (2026). Drones + IA para agricultura de precisión.*
+
+## Autor
+
+Hecho por [Rubén Elías](https://reliasdomi.com). Más proyectos: [Riego-Calc](https://github.com/reliasdomi/riego-calc), calculadora de riego para cultivos de México.
